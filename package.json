@@ -1,0 +1,24 @@
+{
+  "name": "gesture-controlled-digital-notice-board",
+  "version": "1.0.0",
+  "description": "Full-Stack Gesture-Controlled Digital Notice Board (MERN + MediaPipe + Socket.io)",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "create-admin": "node createAdmin.js",
+    "server": "cd backend && npm run start",
+    "client": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev"
+  },
+  "keywords": [
+    "mern",
+    "notice-board",
+    "mediapipe",
+    "gestures",
+    "socket.io"
+  ],
+  "author": "MERN Stack Team",
+  "license": "ISC"
+}
+
